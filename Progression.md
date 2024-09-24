@@ -9,4 +9,12 @@ Nous avons une première idée des différentes étapes à effectuer pour avoir 
 
 0. Ecrire un petit programme test de comptage et l'assembler en ARM pour la charger dans une mémoire virtuelle
 1. Système pour afficher les données sur les LED
-2. ...
+2. Allumer une LED par instruction
+3. Ecrire un ALU ainsi qu'un Register File et le "brancher" sur les différentes entrées
+4. Ecrire le système de branching
+
+Il faudra peut être écrire un petit programme pour télécharger du code assemblé directement vers la mémoire.
+
+Nous nous limiterons aux instructions 16 bits pour l'instant.
+
+Pour la prochaine scéance, nous commencerons par l'étape 0.
