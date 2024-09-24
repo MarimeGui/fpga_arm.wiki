@@ -33,6 +33,6 @@ Au lieu de tester différentes parties de notre système via des LED, nous allon
 
 Nous avons commencé à définir les blocs ALU et EXECUTE ainsi que les interfaces de connexion. Pour cela, nous avons décidé d'utiliser un système de uOPs (micro-opérations) pour définir une table de correspondance entre l'Opcode ARM et les différentes parties de l'ALU.
 
-(image)
+![1000015313](https://github.com/user-attachments/assets/8191ffcd-14c0-4a9a-8b7f-bdac1339548f)
 
 Pour la prochaine scéance, nous allons définir les uOPs (micro-opérations), terminer les définitions entre ALU et DECODE et commencer l'implémentation.
