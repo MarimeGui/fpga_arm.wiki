@@ -18,3 +18,13 @@ Il faudra peut être écrire un petit programme pour télécharger du code assem
 Nous nous limiterons aux instructions 16 bits pour l'instant.
 
 Pour la prochaine scéance, nous commencerons par l'étape 0.
+
+# Day 2
+
+Nous commencons par écrire et à assembler notre programme test.
+
+Nous avons défini que nous utiliserons un bus d'adresses et de données de 32 bits.
+
+Par ailleurs, nous définissons que le processeur foncitonnera en Little Endian pour correspondre à la STM32.
+
+Au lieu de tester différentes parties de notre système via des LED, nous allons plutot utiliser un simulateur tel que ModelSim.
