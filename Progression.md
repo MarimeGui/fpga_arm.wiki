@@ -21,10 +21,18 @@ Pour la prochaine scéance, nous commencerons par l'étape 0.
 
 # Day 2
 
-Nous commencons par écrire et à assembler notre programme test.
+Nous avons écrit un petit code test ainsi que des scripts pour obtenir un fichier contenant seulement le code machine. Celui-ci est désormais disponible dans le repo assembly.
+
+Pour charger ce code en mémoire, nous avons écrit un début de code pour une mémoire. Celui-ci pourra être transformé par un script pour contenir le fichier binaire précédemment généré.
 
 Nous avons défini que nous utiliserons un bus d'adresses et de données de 32 bits.
 
 Par ailleurs, nous définissons que le processeur foncitonnera en Little Endian pour correspondre à la STM32.
 
 Au lieu de tester différentes parties de notre système via des LED, nous allons plutot utiliser un simulateur tel que ModelSim.
+
+Nous avons commencé à définir les blocs ALU et EXECUTE ainsi que les interfaces de connexion. Pour cela, nous avons décidé d'utiliser un système de uOPs (micro-opérations) pour définir une table de correspondance entre l'Opcode ARM et les différentes parties de l'ALU.
+
+(image)
+
+Pour la prochaine scéance, nous allons définir les uOPs (micro-opérations), terminer les définitions entre ALU et DECODE et commencer l'implémentation.
