@@ -46,3 +46,5 @@ Le Register File va permettre la lecture sur les alternances hautes du signal d'
 ![1000015599](https://github.com/user-attachments/assets/1d0846c8-ac41-486d-941b-fb86c22dbb15)
 
 Deux d'entre nous travaillent désormais sur l'ALU, celui-ci étant maintenant bien défini.
+
+Pour la prochaine fois, il faut tester le code ALU sur ModelSim, définir les derniers blocs concernant les Flags, les registres liés à la mémoire tel que PC et LR, un système conditionnel pour changer les Flags ou non.
