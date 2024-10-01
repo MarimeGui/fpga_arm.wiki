@@ -36,3 +36,11 @@ Nous avons commencé à définir les blocs ALU et EXECUTE ainsi que les interfac
 ![1000015313](https://github.com/user-attachments/assets/8191ffcd-14c0-4a9a-8b7f-bdac1339548f)
 
 Pour la prochaine scéance, nous allons définir les uOPs (micro-opérations), terminer les définitions entre ALU et DECODE et commencer l'implémentation.
+
+# Day 3
+
+Nous commencons par reprendre le schéma bloc complet à implémenter.
+
+Le Register File va permettre la lecture sur les alternances hautes du signal d'horloge, tandis que l'écriture depuis le résultat de l'ALU s'effectuera sur les alternances basses.
+
+Deux d'entre nous travaillent désormais sur l'ALU, celui-ci étant maintenant bien défini.
