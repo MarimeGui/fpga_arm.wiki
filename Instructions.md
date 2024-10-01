@@ -1,0 +1,122 @@
+Liste des instructions à implémanter, et comment.
+
+Page 36 du Armv7-M Architecture Reference Manual pour les définitons de flags.
+
+Page 186 du Armv7-M Architecture Reference Manual pour toutes les instructions codées en 16 bits.
+
+Sur cette page, seulement les instructions encodées en 16 bits.
+
+Dans notre cas, les flags seront toujours actualisés, sauf cas contraires indiqués.
+
+Nous ignorons les IT blocks.
+
+# ADC
+Add with Carry
+## Entre registres
+
+```0b0100000101aaabbb```
+
+| Paramètre  | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Registre |
+
+```a <= a + b```
+
+# ADD
+## Entre Registres
+
+```0b0001100aaabbbccc```
+
+```c <= a + b```
+
+| Paramètre  | Description |
+| ------------- | ------------- |
+| a  | LHS  |
+| b  | RHS  |
+| c  | Registre de destination |
+
+## Entre Nombre et Registre
+
+```0b0001110aaabbbccc```
+
+```c <= #a + b```
+
+| Paramètre  | Description |
+| ------------- | ------------- |
+| a  | Nombre direct |
+| b  | RHS  |
+| c  | Registre de destination |
+
+## Ajoute à un registre
+
+```0b00110aaabbbbbbbb```
+
+```a <= a + #b```
+
+| Paramètre  | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Nombre direct  |
+
+## SP et Immediate vers Registre
+
+```0b10101aaabbbbbbbb```
+
+```a <= SP + #b```
+
+**Ne met pas à jour les flags.**
+
+| Paramètre  | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Nombre direct |
+
+## SP et Immediate
+
+```0b101100000aaaaaaa```
+
+```SP <= SP + #a```
+
+**Ne met pas à jour les flags.**
+
+| Paramètre  | Description |
+| ------------- | ------------- |
+| a  | Nombre direct |
+
+# ADR
+
+```0b10100aaabbbbbbbb```
+
+```a <= PC + #b```
+
+| Paramètre  | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Nombre direct |
+
+# AND
+
+```0b0100000000aaabbb```
+
+```b <= b AND a```
+
+| Paramètre  | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Registre |
+
+# ASR
+Arithmetic shift right
+
+Presque comme un LSR mais particulier.
+
+```0b00010aaaaabbbccc```
+
+```c <= b >> a```
+
+| Paramètre  | Description |
+| ------------- | ------------- |
+| a  | Immediate UInt |
+| b  | Registre |
+| b  | Registre |
