@@ -43,4 +43,6 @@ Nous commencons par reprendre le schéma bloc complet à implémenter.
 
 Le Register File va permettre la lecture sur les alternances hautes du signal d'horloge, tandis que l'écriture depuis le résultat de l'ALU s'effectuera sur les alternances basses.
 
+![1000015599](https://github.com/user-attachments/assets/1d0846c8-ac41-486d-941b-fb86c22dbb15)
+
 Deux d'entre nous travaillent désormais sur l'ALU, celui-ci étant maintenant bien défini.
