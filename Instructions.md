@@ -444,3 +444,127 @@ Table des bits de séléction (b) dessous.
 | 6 | R6 |
 | 7 | R7 |
 
+# PUSH
+
+```0b1011010abbbbbbbb```
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a | Si 1, PC sélectionné |
+| b | Liste des registres sélectionnés |
+
+Table des bits de séléction (b) dessous.
+
+| Bit | Registre |
+| ------------- | ------------- |
+| 0 | R0 |
+| 1 | R1 |
+| 2 | R2 |
+| 3 | R3 |
+| 4 | R4 |
+| 5 | R5 |
+| 6 | R6 |
+| 7 | R7 |
+
+# REV
+
+```0b100010111aaabbb```
+
+Rb <= Renverse_byte_order(Ra)
+
+Par exemple, en divisant le registre en 4 bytes : ```ABCD``` devient ```DCBA``.
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a | Registre |
+| b | Registre |
+
+# REV16
+
+```0b1011101001aaabbb```
+
+Rb <= Renverse_2byte_par_2byte(Ra)
+
+Par exemple, en divisant le registre en 4 bytes : ```ABCD``` devient ```BADC``.
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a | Registre |
+| b | Registre |
+
+# REVSH
+
+```0b1011101011aaabbb```
+
+Rb <= bizarrerie de Ra
+
+Par exemple, en divisant le registre en 4 bytes : ```ABCD``` devient ```XXDC`` où XX est 0x00 si MSB de D est 0 et 0xFF sinon.
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a | Registre |
+| b | Registre |
+
+# ROR
+
+```0b0100000111aaabbb```
+
+(rotate right)
+
+Rb <= Rb ROR Ra
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a | Registre |
+| b | Registre |
+
+# RSB
+
+## Immediate
+
+```0b0100001001aaabbb```
+Pas implémenté pour l'instant
+
+# SBC
+
+## Immediate
+Pas implémenté en 16
+
+## Register
+
+```0b0100000110aaabbb`
+Pas implémenté
+
+# SEV
+NON
+
+# STM
+
+Non implémenté
+
+# STR
+
+## Immediate
+
+###T1
+```0b01100aaaaabbbccc```
+
+[Rb + a] <= Rc
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a | Entier |
+| b | Registre |
+| c | Registre |
+
+### T2
+
+```0b10010aaabbbbbbbb```
+
+[Rb] <= a
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a | Registre |
+| b | Va |
+
