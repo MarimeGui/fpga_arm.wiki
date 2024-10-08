@@ -338,3 +338,109 @@ Rb <= Rb >> a+1
 | a  | Entier nonsigné |
 | b  | Registre |
 
+ ## Register
+
+```0b0100000011aaabbb```
+
+
+Rb <= Rb >> Ra
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Registre |
+
+
+# MOV
+## Immediate
+
+```0b00100aaabbbbbbbb```
+
+Ra <= b
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Entier |
+
+## Register
+
+```0b0000000000aaabbb```
+Rb <= Ra
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Registre |
+
+Il existe d'autres formes de MOV mais nous ne les implémentons pas.
+
+
+# MUL
+
+```0b0100001101aaabbb```
+
+Rb <= Ra*Rb
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Registre |
+
+
+# MVN
+
+## Immediate
+
+Pas de forme en 16 bits.
+
+## Register
+
+```0b0100001111aaabbb```
+
+Rb <= !Ra
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Registre |
+
+
+# NOP
+
+Ne fait RIEN!
+
+```0b1011111100000000```
+
+# ORR
+
+```0b0100001100aaabbb```
+Rb <= Rb OR Ra
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Registre |
+
+# POP
+
+```0b1011110abbbbbbbb```
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a | Si 1, PC sélectionné |
+| b | Liste des registres sélectionnés |
+
+Table des bits de séléction (b) dessous.
+
+| Bit | Registre |
+| ------------- | ------------- |
+| 0 | R0 |
+| 1 | R1 |
+| 2 | R2 |
+| 3 | R3 |
+| 4 | R4 |
+| 5 | R5 |
+| 6 | R6 |
+| 7 | R7 |
+
