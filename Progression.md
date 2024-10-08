@@ -48,3 +48,5 @@ Le Register File va permettre la lecture sur les alternances hautes du signal d'
 Deux d'entre nous travaillent désormais sur l'ALU, celui-ci étant maintenant bien défini.
 
 Pour la prochaine fois, il faut tester le code ALU sur ModelSim, définir les derniers blocs concernant les Flags, les registres liés à la mémoire tel que PC et LR, un système conditionnel pour changer les Flags ou non.
+
+# Day 4
