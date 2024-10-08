@@ -50,4 +50,13 @@ Deux d'entre nous travaillent désormais sur l'ALU, celui-ci étant maintenant b
 Pour la prochaine fois, il faut tester le code ALU sur ModelSim, définir les derniers blocs concernant les Flags, les registres liés à la mémoire tel que PC et LR, un système conditionnel pour changer les Flags ou non.
 
 # Day 4
+
+L'implémentation du ALU est terminée et testée via ModelSim.
+
 ![Screenshot 2024-10-08 163922](https://github.com/user-attachments/assets/99df652d-76c4-41d3-a073-926c313a254d)
+
+Nous avons en parallèle coninué à retranscrire les instructions sur le Wiki.
+
+Le Regsiter File a commencé à être implémenté, les tests en cours d'écriture.
+
+Nous avons re-débattu sur le problème de la lecture puis la mise à jour des registres dans le Register File pendant une seule période, nous partons pour le moment sur l'utilisation des fronts descendants pour la lecture et les fronts montants pour l'écriture.
