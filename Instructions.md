@@ -147,3 +147,93 @@ Branch
 | Paramètre | Description |
 | ------------- | ------------- |
 | a  | Destination (entier signé) |
+
+# BIC
+
+Bit Clear Regsiter
+
+```0b0100001110aaabbb```
+
+```b <= b AND !a```
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Register |
+| b  | Register |
+
+# BKPT
+
+Pas utile.
+
+# BLX
+
+```0b010001111aaaa000```
+
+Surement pas utile.
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Register |
+
+# BX
+
+```0b010001110aaaa000```
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Register |
+
+# CBZ, CBNZ
+
+Passe pour le moment
+
+# CMN
+
+```0b0100001011aaabbb```
+
+Effectue a + b sans stocker le résultat mais met à jour les flags.
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Register |
+| b  | Register |
+
+# CMP
+
+```0b0100001010aaabbb```
+
+Effectue b - 1 sans stocker le résultat mais met à jour les flags.
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Register |
+| b  | Register |
+
+Il existe d'autres formes.
+
+# CPS
+
+Passe pour l'instant.
+
+# EOR
+
+```0b0100000001aaabbb```
+
+b <= b XOR a
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Registre |
+
+# IT
+
+Passe pour l'instant.
+
+# LDM
+
+Passe pour l'instant.
+
+# LDR
+
+```0b```
