@@ -546,7 +546,7 @@ Non implémenté
 
 ## Immediate
 
-###T1
+### T1
 ```0b01100aaaaabbbccc```
 
 [Rb + a] <= Rc
