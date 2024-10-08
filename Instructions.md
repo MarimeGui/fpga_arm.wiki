@@ -126,29 +126,24 @@ Presque comme un LSR mais particulier.
 # B
 Branch
 
-```0b1101aaaabbbbbbbb```
-
-
+| Mnémonique | Code | Descirpiton | Flags |
+| ------------- | ------------- | ------------- | ------------- |
+| BEQ | ```0b11010000aaaaaaaa``` | Equal | Z = 1 |
+| BNE | ```0b11010001aaaaaaaa``` | Not Equal | Z = 0 |
+| BCS | ```0b11010010aaaaaaaa``` | Carry Set | C = 1 |
+| BCC | ```0b11010011aaaaaaaa``` | Carry Clear | C = 0 |
+| BMI | ```0b11010100aaaaaaaa``` | Minus, Negative | N = 1 |
+| BPL | ```0b11010101aaaaaaaa``` | Plus, positive or zero | N = 0 |
+| BVS | ```0b11010110aaaaaaaa``` | Overflow | V = 1 |
+| BVC | ```0b11010111aaaaaaaa``` | No Overflow | V = 0 |
+| BHI | ```0b11011000aaaaaaaa``` | Unsigned Integer | C = 1 AND Z = 0 |
+| BLS | ```0b11011001aaaaaaaa``` | Unsigned lower or same | C = 0 OR Z = 1 |
+| BGE | ```0b11011010aaaaaaaa``` | Signed greater than or equal | N = V |
+| BLT | ```0b11011011aaaaaaaa``` | Signed less than | N != V |
+| BGT | ```0b11011100aaaaaaaa``` | Signed greater than | Z = 0 AND N = V |
+| BLE | ```0b11011101aaaaaaaa``` | Signed less than or Equal | Z = 1 OR N != V |
+| B | ```0b11011110aaaaaaaa``` | Always (Unconditional) | None |
 
 | Paramètre | Description |
 | ------------- | ------------- |
-| a  | Condition |
-| b  | Destination (entier signé) |
-
-| Mnémonique | Code | Descirpiton | Flags |
-| ------------- | ------------- | ------------- | ------------- |
-| BEQ | ```0b0000``` | Equal | Z = 1 |
-| BNE | ```0b0001``` | Not Equal | Z = 0 |
-| BCS | ```0b0010``` | Carry Set | C = 1 |
-| BCC | ```0b0011``` | Carry Clear | C = 0 |
-| BMI | ```0b0100``` | Minus, Negative | N = 1 |
-| BPL | ```0b0101``` | Plus, positive or zero | N = 0 |
-| BVS | ```0b0110``` | Overflow | V = 1 |
-| BVC | ```0b0111``` | No Overflow | V = 0 |
-| BHI | ```0b1000``` | Unsigned Integer | C = 1 AND Z = 0 |
-| BLS | ```0b1001``` | Unsigned lower or same | C = 0 OR Z = 1 |
-| BGE | ```0b1010``` | Signed greater than or equal | N = V |
-| BLT | ```0b1011``` | Signed less than | N != V |
-| BGT | ```0b1100``` | Signed greater than | Z = 0 AND N = V |
-| BLE | ```0b1101``` | Signed less than or Equal | Z = 1 OR N != V |
-| B | ```0b1110``` | Always (Unconditional) | None |
+| a  | Destination (entier signé) |
