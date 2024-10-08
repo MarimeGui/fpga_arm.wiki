@@ -50,3 +50,4 @@ Deux d'entre nous travaillent désormais sur l'ALU, celui-ci étant maintenant b
 Pour la prochaine fois, il faut tester le code ALU sur ModelSim, définir les derniers blocs concernant les Flags, les registres liés à la mémoire tel que PC et LR, un système conditionnel pour changer les Flags ou non.
 
 # Day 4
+![Screenshot 2024-10-08 163922](https://github.com/user-attachments/assets/99df652d-76c4-41d3-a073-926c313a254d)
