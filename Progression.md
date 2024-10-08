@@ -60,3 +60,6 @@ Nous avons en parallèle coninué à retranscrire les instructions sur le Wiki.
 Le Regsiter File a commencé à être implémenté, les tests en cours d'écriture.
 
 Nous avons re-débattu sur le problème de la lecture puis la mise à jour des registres dans le Register File pendant une seule période, nous partons pour le moment sur l'utilisation des fronts descendants pour la lecture et les fronts montants pour l'écriture.
+
+![1000015648](https://github.com/user-attachments/assets/b7992872-c8b2-48b6-a658-a1bd17e7dacd)
+
