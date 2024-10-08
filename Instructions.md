@@ -523,19 +523,23 @@ Rb <= Rb ROR Ra
 ## Immediate
 
 ```0b0100001001aaabbb```
+
 Pas implémenté pour l'instant
 
 # SBC
 
 ## Immediate
+
 Pas implémenté en 16
 
 ## Register
 
 ```0b0100000110aaabbb`
+
 Pas implémenté
 
 # SEV
+
 NON
 
 # STM
@@ -547,6 +551,7 @@ Non implémenté
 ## Immediate
 
 ### T1
+
 ```0b01100aaaaabbbccc```
 
 [Rb + a] <= Rc
@@ -561,10 +566,52 @@ Non implémenté
 
 ```0b10010aaabbbbbbbb```
 
-[Rb] <= a
+[b] <= Ra
 
 | Paramètre | Description |
 | ------------- | ------------- |
 | a | Registre |
-| b | Va |
+| b | Valeur adresse mémoire |
 
+## Register
+
+```0b0101000aaabbbccc```
+
+[Rb + Ra] <= Rc
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a | Registre |
+| b | Registre |
+| c | Registre |
+
+# STRB
+
+## Immediate
+
+```0b01110aaaaabbbccc```
+
+[Rb +a] <= Les 8 bits de poids faible de Rc
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a | Entier |
+| b | Registre |
+| c | Registre |
+
+## Register
+
+```0b0101010aaabbbccc```
+
+[Rb +Ra] <= Les 8 bits de poids faible de Rc
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a | Registre |
+| b | Registre |
+| c | Registre |
+
+
+# STRH
+
+## Immediate (p397)
