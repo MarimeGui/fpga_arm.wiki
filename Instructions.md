@@ -236,4 +236,105 @@ Passe pour l'instant.
 
 # LDR
 
-```0b```
+## Immediate
+
+### Registre normaux
+
+```0b01101aaaaabbbccc```
+
+Rc <= [Rb]+a 
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Entier signé |
+| b  | Registre |
+| c  | Registre |
+
+### Pour SP
+
+```0b10011aaabbbbbbbb```
+
+Ra <= [SP]+b
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Registre|
+| b  | Entier signé|
+
+## Litteral
+
+```0b01001aaabbbbbbbb```
+
+Ra <= PC +b
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Entier signé |
+
+ ## Register
+
+```0b0101100aaabbbccc```
+
+Rc <= [Rb] + Ra
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Registre |
+| c  | Registre |
+
+# LDRB
+
+Passe pour l'instant.
+
+# LDRH
+
+Passe pour l'instant.
+
+#LDRSB
+
+Passe pour l'instant.
+
+#LDRSH
+
+Passe pour l'instant.
+
+# LSL
+
+## Immediate
+
+```0b00000aaaaabbbccc```
+
+Rc <= Rb << a
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Entier signé |
+| b  | Registre |
+| c  | Registre |
+
+## Register 
+
+```0b0100000010aaabbb```
+
+Rb <= Rb << Ra
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Registre |
+| b  | Registre |
+
+# LSR
+
+## Immediate 
+
+```0b00001aaaaabbbccc```
+
+Rb <= Rb >> a+1
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Entier nonsigné |
+| b  | Registre |
+
