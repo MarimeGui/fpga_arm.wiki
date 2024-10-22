@@ -76,3 +76,7 @@ Ci-dessous la simulation Modelsim.
 Nous nous sommes rendus compte qu'il était impossible de lire la prochaine instruction ainsi qu'une adresse mémoire (par exemple via un LDR) en même temps. Cela veut donc dire qu'il faut soit diviser la fréquence du processeur par 2, ce qui rendrait le processeur trop lent, soit prendre deux cycles d'horloge pour tout effectuer. Nous allons privilégier la seconde option car c'est ce qui est réellement implémenté sur un Cortex.
 
 [Référence Instruction / Cycles Horloge](https://developer.arm.com/documentation/ddi0439/b/CHDDIGAC)
+
+Nous nous sommes concertés sur la manière d'implémenter un cycle "stalling".
+
+![1000015736](https://github.com/user-attachments/assets/244cb94b-eb6b-4672-a288-ed88de072ceb)
