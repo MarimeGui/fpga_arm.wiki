@@ -63,3 +63,8 @@ Nous avons re-débattu sur le problème de la lecture puis la mise à jour des r
 
 ![1000015648](https://github.com/user-attachments/assets/b7992872-c8b2-48b6-a658-a1bd17e7dacd)
 
+Pour la prochaine scéance, nous commencerons l'implémentation du bloc Decode.
+
+# Day 5
+
+
