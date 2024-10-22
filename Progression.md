@@ -67,4 +67,12 @@ Pour la prochaine scéance, nous commencerons l'implémentation du bloc Decode.
 
 # Day 5
 
+Nous avons commencé l'écriture du bloc Decode, celui-ci fonctionne pour quelques instructions.
 
+Ci-dessous la simulation Modelsim.
+
+![image](https://github.com/user-attachments/assets/16305bba-1731-4fe6-8e59-c7e6ec334d59)
+
+Nous nous sommes rendus compte qu'il était impossible de lire la prochaine instruction ainsi qu'une adresse mémoire (par exemple via un LDR) en même temps. Cela veut donc dire qu'il faut soit diviser la fréquence du processeur par 2, ce qui rendrait le processeur trop lent, soit prendre deux cycles d'horloge pour tout effectuer. Nous allons privilégier la seconde option car c'est ce qui est réellement implémenté sur un Cortex.
+
+[Référence Instruction / Cycles Horloge](https://developer.arm.com/documentation/ddi0439/b/CHDDIGAC)
