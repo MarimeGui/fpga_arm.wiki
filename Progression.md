@@ -80,3 +80,11 @@ Nous nous sommes rendus compte qu'il était impossible de lire la prochaine inst
 Nous nous sommes concertés sur la manière d'implémenter un cycle "stalling".
 
 ![1000015736](https://github.com/user-attachments/assets/244cb94b-eb6b-4672-a288-ed88de072ceb)
+
+Pour la prochaine scéance, nous allons nous attarder au pipeline control.
+
+# Day 6
+
+
+
+
