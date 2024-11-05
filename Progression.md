@@ -85,6 +85,12 @@ Pour la prochaine scéance, nous allons nous attarder au pipeline control.
 
 # Day 6
 
+Aujourd'hui, nous avons réfléchi au problèmes liés aux instructions liées à la mémoire, c'est à dire ```LDR``` et ```STR```.
 
+Nous avons aussi réfléechi à une potentielle implémentation de ```PUSH``` et ```POP```, mais ces instructions nous semblent particulièrement compliquées à réaliser. Il sera potientiellement possible de les ajouter plus tard si le temps qu'il nous reste est suffisant.
 
+La majorité du design est maintenant terminé. Il faut maintenant écrire le code de tous les modules !
 
+Il faut aussi penser à écrire des tests utilisant plus de modules à la fois, pour vérifier leur compatibilité.
+
+Pour la prochaine scéance, nous continurons à écrire de DECODE pour rajouter au moins toutes les instructions du LCM3. Nous essayerons aussi d'implémenter le FETCH.
