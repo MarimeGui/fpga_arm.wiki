@@ -121,9 +121,17 @@ Presque comme un LSR mais particulier.
 | ------------- | ------------- |
 | a  | Immediate UInt |
 | b  | Registre |
-| b  | Registre |
+| c  | Registre |
 
 # B
+
+```0b11100aaaaaaaaaaa```
+
+| Paramètre  | Description |
+| ------------- | ------------- |
+| a  | Immediate Signed |
+
+# BXX
 Branch
 
 | Mnémonique | Code | Descirpiton | Flags |
@@ -142,7 +150,7 @@ Branch
 | BLT | ```0b11011011aaaaaaaa``` | Signed less than | N != V |
 | BGT | ```0b11011100aaaaaaaa``` | Signed greater than | Z = 0 AND N = V |
 | BLE | ```0b11011101aaaaaaaa``` | Signed less than or Equal | Z = 1 OR N != V |
-| B | ```0b11011110aaaaaaaa``` | Always (Unconditional) | None |
+| (BAL) | ```0b11011110aaaaaaaa``` | Always (Unconditional, invalid) | None |
 
 | Paramètre | Description |
 | ------------- | ------------- |
