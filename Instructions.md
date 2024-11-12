@@ -200,16 +200,27 @@ Effectue a + b sans stocker le résultat mais met à jour les flags.
 
 # CMP
 
+## Register to Register
+
 ```0b0100001010aaabbb```
 
-Effectue b - 1 sans stocker le résultat mais met à jour les flags.
+Effectue b - a sans stocker le résultat mais met à jour les flags.
 
 | Paramètre | Description |
 | ------------- | ------------- |
 | a  | Register |
 | b  | Register |
 
-Il existe d'autres formes.
+## Register to Immediate
+
+```0b00101aaabbbbbbbb```
+
+a - b, sans stockage du résultat mais mise à jour des flags.
+
+| Paramètre | Description |
+| ------------- | ------------- |
+| a  | Register |
+| b  | Immediate 8 |
 
 # CPS
 
