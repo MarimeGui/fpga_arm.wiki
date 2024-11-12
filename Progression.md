@@ -96,3 +96,7 @@ Il faut aussi penser à écrire des tests utilisant plus de modules à la fois, 
 Pour la prochaine scéance, nous continurons à écrire de DECODE pour rajouter au moins toutes les instructions du LCM3. Nous essayerons aussi d'implémenter le FETCH.
 ![1000015817](https://github.com/user-attachments/assets/85de7912-ed3d-44bd-bbd0-6cf9264ab04f)
 ![1000015819](https://github.com/user-attachments/assets/25099d3f-eb43-4f53-8801-55a1431598bb)
+
+# Day 7
+
+En implémentant les instructions LDR et STR, dans le LCM3, nous nous sommes rendus compte que celles-ci sont en réalité les instructions avec un offset en immediate, celui-ci est simplement toujours nul. Nous allons implémanter l'instruction telle qu'indiquée dans les documentations officielles. En effet, si un assembleur "LCM3" venait à écrire cette instruction, elle sera de toute manière correctement éxecutée.
