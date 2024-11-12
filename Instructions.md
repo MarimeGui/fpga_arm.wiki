@@ -643,4 +643,24 @@ Non implémenté
 
 ## Immediate 3
 
+```0b0001111aaabbbccc```
+
+```c <= b - a```
+
+| Paramètre  | Description |
+| ------------- | ------------- |
+| a  | RHS  |
+| b  | LHS  |
+| c  | Registre de destination |
+
 ## Immediate 8
+
+```0b00111aaabbbbbbbb```
+
+```a <= a - b```
+
+| Paramètre  | Description |
+| ------------- | ------------- |
+| a  | RHS  |
+| b  | LHS  |
+| c  | Registre de destination |
