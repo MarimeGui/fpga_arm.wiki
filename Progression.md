@@ -94,3 +94,5 @@ La majorité du design est maintenant terminé. Il faut maintenant écrire le co
 Il faut aussi penser à écrire des tests utilisant plus de modules à la fois, pour vérifier leur compatibilité.
 
 Pour la prochaine scéance, nous continurons à écrire de DECODE pour rajouter au moins toutes les instructions du LCM3. Nous essayerons aussi d'implémenter le FETCH.
+![1000015817](https://github.com/user-attachments/assets/85de7912-ed3d-44bd-bbd0-6cf9264ab04f)
+![1000015819](https://github.com/user-attachments/assets/25099d3f-eb43-4f53-8801-55a1431598bb)
