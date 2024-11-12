@@ -615,3 +615,21 @@ Non implémenté
 # STRH
 
 ## Immediate (p397)
+
+# SUB
+
+## Entre Registres
+
+```0b0001101aaabbbccc```
+
+```c <= b - a```
+
+| Paramètre  | Description |
+| ------------- | ------------- |
+| a  | RHS  |
+| b  | LHS  |
+| c  | Registre de destination |
+
+## Immediate 3
+
+## Immediate 8
