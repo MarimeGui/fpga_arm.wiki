@@ -321,7 +321,7 @@ Rc <= Rb << a
 
 | Paramètre | Description |
 | ------------- | ------------- |
-| a  | Entier signé |
+| a  | Entier 5 |
 | b  | Registre |
 | c  | Registre |
 
