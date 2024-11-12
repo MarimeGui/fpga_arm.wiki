@@ -657,8 +657,8 @@ Non implémenté
 
 | Paramètre  | Description |
 | ------------- | ------------- |
-| a  | RHS  |
-| b  | LHS  |
+| a  | Immediate |
+| b  | Registre |
 | c  | Registre de destination |
 
 ## Immediate 8
@@ -669,6 +669,5 @@ Non implémenté
 
 | Paramètre  | Description |
 | ------------- | ------------- |
-| a  | RHS  |
-| b  | LHS  |
-| c  | Registre de destination |
+| a  | Registre |
+| b  | Immediate 8 |
