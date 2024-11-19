@@ -99,8 +99,8 @@ Pour la prochaine scéance, nous continurons à écrire de DECODE pour rajouter 
 
 # Day 7
 
-En implémentant les instructions LDR et STR, dans le LCM3, nous nous sommes rendus compte que celles-ci sont en réalité les instructions avec un offset en immediate, celui-ci est simplement toujours nul. Nous allons implémanter l'instruction telle qu'indiquée dans les documentations officielles. En effet, si un assembleur "LCM3" venait à écrire cette instruction, elle sera de toute manière correctement éxecutée.
+En implémentant les instructions LDR et STR, dans le LCM3, nous nous sommes rendus compte que celles-ci sont en réalité les instructions avec un offset en immediate, celui-ci est simplement toujours nul. Nous allons implémenter l'instruction telle qu'indiquée dans les documentations officielles. En effet, si un assembleur "LCM3" venait à écrire cette instruction, elle sera de toute manière correctement éxecutée.
 
-Nous avons réussi à implémenter et tester le DECODE pour toutes les instructions du LCM3, ainsi que l'implémantation du controle de la parité SRAM, et autres codes relatifs à la RAM et la ROM.
+Nous avons réussi à implémenter et tester le DECODE pour toutes les instructions du LCM3, ainsi que l'implémentation du controle de la parité SRAM, et autres codes relatifs à la RAM et la ROM.
 
 Pour la prochaine scéance, il est temps d'assembler les différentes sous-parties et de les tester comme un ensemble.
