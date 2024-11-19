@@ -115,4 +115,8 @@ Une chose en amenant une autre, nous avons une fois pour toute mis au clair notr
 
 Pas autant d'implémentation que voulu, mais le STR et LDR sont maintenant bien définis.
 
+![1000015869](https://github.com/user-attachments/assets/5419fc4b-2f85-4708-afc2-f5b05f9f0e1a)
+![1000015871](https://github.com/user-attachments/assets/f9d1ff8c-df0e-4f59-bc13-1a2fd236676e)
+
+
 Pour la fois suivante, il faudrait terminer le Branch et ses conditions; ainsi que tous les signaux marqués sur le tableau. En parallèle, il faudrait écrire le FETCH, vu que celui-ci devrait maintenant être clair.
