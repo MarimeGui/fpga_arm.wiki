@@ -99,8 +99,20 @@ Pour la prochaine scéance, nous continurons à écrire de DECODE pour rajouter 
 
 # Day 7
 
-En implémentant les instructions LDR et STR, dans le LCM3, nous nous sommes rendus compte que celles-ci sont en réalité les instructions avec un offset en immediate, celui-ci est simplement toujours nul. Nous allons implémenter l'instruction telle qu'indiquée dans les documentations officielles. En effet, si un assembleur "LCM3" venait à écrire cette instruction, elle sera de toute manière correctement éxecutée.
+En implémentant les instructions LDR et STR, dans le LCM3, nous nous sommes rendus compte que celles-ci sont en réalité les instructions avec un offset en immediate, celui-ci est simplement toujours nul. Nous allons implémenter l'instruction telle qu'indiquée dans les documentations officielles. En effet, si un assembleur "LCM3" venait à écrire cette instruction, elle sera de toute manière correctement exécutée.
 
-Nous avons réussi à implémenter et tester le DECODE pour toutes les instructions du LCM3, ainsi que l'implémentation du controle de la parité SRAM, et autres codes relatifs à la RAM et la ROM.
+Nous avons réussi à implémenter et tester le DECODE pour toutes les instructions du LCM3, ainsi que l'implémentation du contrôle de la parité SRAM, et autres codes relatifs à la RAM et la ROM.
 
-Pour la prochaine scéance, il est temps d'assembler les différentes sous-parties et de les tester comme un ensemble.
+Pour la prochaine séance, il est temps d'assembler les différentes sous-parties et de les tester comme un ensemble.
+
+# Day 8
+
+Pour démarrer la séance, nous avons voulu commencer par construire le bloc principal processeur avec les trois sous parties.
+
+Or, nous nous sommes rendus compte que nous n'avions pas encore de bloc Fetch à utiliser, et en regardant les différents tableaux que nous avons dessiné jusqu'à présent, nous nous sommes penchés sur les signaux que ce bloc doit avoir.
+
+Une chose en amenant une autre, nous avons une fois pour toute mis au clair notre stratégie pour les LDR, STR et Branch. Cela a au final pris presque toute la scéance.
+
+Pas autant d'implémentation que voulu, mais le STR et LDR sont maintenant bien définis.
+
+Pour la fois suivante, il faudrait terminer le Branch et ses conditions; ainsi que tous les signaux marqués sur le tableau. En parallèle, il faudrait écrire le FETCH, vu que celui-ci devrait maintenant être clair.
