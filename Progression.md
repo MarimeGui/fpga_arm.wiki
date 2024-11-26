@@ -120,3 +120,22 @@ Pas autant d'implémentation que voulu, mais le STR et LDR sont maintenant bien 
 
 
 Pour la fois suivante, il faudrait terminer le Branch et ses conditions; ainsi que tous les signaux marqués sur le tableau. En parallèle, il faudrait écrire le FETCH, vu que celui-ci devrait maintenant être clair.
+
+# Day 9
+
+Aujourd'hui, nous avons beaucoup travaillé sur l'implémentation.
+
+Un travail a été réalisé sur le Fetch ainsi que sur son Test bench avec une ROM basique.
+
+Cela peut paraître comme étant peu de code, mais beaucoup de réflexion a eu lieu concernant l'utilisation des regsitres ou wires, temps montants contre descendants...
+
+Il est clair que le Fetch ne fera que prendre les données venant actuellement du bus mémoire, sans logique particulière.
+Le changement de la valeur PC se fera de manière externe au bloc Fetch, soit par le Register File qui incrémentera la valeur automatiquement, soit par un Branch qui peut complètement changer la valeur de PC.
+Ainsi, l'adresse du bus mémoire sera simplement choisie en prenant la valeur actuelle du PC au moment de l'accès, celui-ci se faisant en décalé car sur un front d'horloge descendant.
+
+En effet, la ROM a du être retravaillée car elle ne permettait pas les accès non-alignés sur 4 bytes, ce qui est essentiel dans notre design.
+Aussi, elle travaille maintenant seulement sur les fronts descendants.
+
+Il y a aussi eu des progrès sur les test benches Global et Decode/Execute.
+
+Pour la prochaine séance, il faut finir la correction de la ROM (et appliquer celle-ci aux autres blocs RAM) et essayer de faire fonctionner l système global.
