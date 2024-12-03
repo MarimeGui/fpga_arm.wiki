@@ -139,3 +139,7 @@ Aussi, elle travaille maintenant seulement sur les fronts descendants.
 Il y a aussi eu des progrès sur les test benches Global et Decode/Execute.
 
 Pour la prochaine séance, il faut finir la correction de la ROM (et appliquer celle-ci aux autres blocs RAM) et essayer de faire fonctionner l système global.
+
+# Day 10
+
+A l'annonce du compte rendu intermédiaire, nous allons pour le moment mettre de côté l'implémentation pour travailler sur le rapport.
