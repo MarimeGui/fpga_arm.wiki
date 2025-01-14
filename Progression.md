@@ -143,3 +143,21 @@ Pour la prochaine séance, il faut finir la correction de la ROM (et appliquer c
 # Day 10
 
 A l'annonce du compte rendu intermédiaire, nous allons pour le moment mettre de côté l'implémentation pour travailler sur le rapport.
+
+# Day 11
+
+Par rapport a ce qui a été dit lors de la soutenance orale, nous nou ssommes repenchés sur la structure même du processeur.
+
+En effet, nous étions partis sur une architecture de type "Von Neumann", alors qu'il est beaucoup plus simple d'implémenter une architecture de type "Harvard".
+
+Dans tous les processeurs modernes, l'architecture est de type "Von Neumann" du point de vue extérieur, cela permet de tout relier sur un seul bus.
+
+Cependant, à l'intérieur du processeur, il existe bien deux mémoires pour les instructions et le données séparées, ce sont les "Instruction Cache" et "Data Cache".
+
+Nous avons donc décidé de changer notre modèle pour celui de Harvard pour éviter de perdre plus de temps pour la synchronisation.
+
+Il faut effectuer quelques changements, dont nous avons discuté pendant cette séance. Heureusement, le modèle étant plus simple, les modifications sont précises et relativement simples.
+
+Il reste possible de revenir a une architecture "Von Neumann" si il nous reste du temps. Pour cela, il suffira de modifier les Instruction et Data caches.
+
+Pour la prochaine séance, Théo travaillera sur le Data Cache, Nicolas sur le Instruction Cache, Léo le Decode et le  Branch Condition Check et Guillaume sur le Reg File.
