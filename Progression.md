@@ -164,4 +164,25 @@ Il reste possible de revenir a une architecture "Von Neumann" si il nous reste d
 ![1000016169](https://github.com/user-attachments/assets/a9801905-0c8b-4501-8a13-e135b8b84b03)
 
 
-Pour la prochaine séance, Théo travaillera sur le Data Cache, Nicolas sur le Instruction Cache, Léo le Decode et le  Branch Condition Check et Guillaume sur le Reg File.
+Pour la prochaine séance, Théo travaillera sur le Data Cache, Nicolas sur le Instruction Cache, Léo le Decode et le Branch Condition Check et Guillaume sur le Reg File.
+
+# Day 12
+
+Comme prévu durant la dernière séance, nous avons implémenté ce sur quoi nous devions travailler.
+
+On remarque l'avancée sur:
+- Instruction Cache
+- Branch Condition Check
+- Data Cache
+- Register File
+- Decode
+- Fetch
+
+Avec les test benches associés, on s'assure d'un fonctionnement se rapprochant de celui désiré.
+
+Il faut pour la prochaine séance relier les modules entre eux et tester a plus grande échelle.
+Un problème que nous allons sûrement rencontrer est qu'il va falloir s'assurer de la compatibilité entre fronts montants et descendants sur tous les modules.
+
+Un premier effort a été réalisé pour le module Execute, celui-ci n'est pas encore terminé. Il faudra adapter le test bench déjà existant, qui testait les modules individuellement.
+
+Pour la prochaine fois, on continuera d'écrire les tests puis de tester à plus grande échelle. Il serait aussi intéressant de tester sur Vivado pour vois si il y a des différences avec ModelSim.
