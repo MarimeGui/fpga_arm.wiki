@@ -160,4 +160,8 @@ Il faut effectuer quelques changements, dont nous avons discuté pendant cette s
 
 Il reste possible de revenir a une architecture "Von Neumann" si il nous reste du temps. Pour cela, il suffira de modifier les Instruction et Data caches.
 
+![1000016167](https://github.com/user-attachments/assets/78308448-4322-46a5-a8ef-a0ad82cda77e)
+![1000016169](https://github.com/user-attachments/assets/a9801905-0c8b-4501-8a13-e135b8b84b03)
+
+
 Pour la prochaine séance, Théo travaillera sur le Data Cache, Nicolas sur le Instruction Cache, Léo le Decode et le  Branch Condition Check et Guillaume sur le Reg File.
