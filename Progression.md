@@ -190,3 +190,11 @@ Pour la prochaine fois, on continuera d'écrire les tests puis de tester à plus
 # Day 13
 
 TODO: Merge Fetch et ICache
+
+Nous avons débuté l'utilisation de Vivado et des tests sur vraie carte physique.
+
+Aussi, le test bench Execute fonctionne pour les opérations arithmétiques basiques !
+
+Il semble qu'il y ait un souci avec le BCC cependant. Il faudra le corriger la prochaine fois.
+
+Il faut aussi terminer le test bench Execute afin de tester toutes les instructions et vérifier qu'elles fonctionnent.
