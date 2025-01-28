@@ -186,3 +186,7 @@ Un problème que nous allons sûrement rencontrer est qu'il va falloir s'assurer
 Un premier effort a été réalisé pour le module Execute, celui-ci n'est pas encore terminé. Il faudra adapter le test bench déjà existant, qui testait les modules individuellement.
 
 Pour la prochaine fois, on continuera d'écrire les tests puis de tester à plus grande échelle. Il serait aussi intéressant de tester sur Vivado pour vois si il y a des différences avec ModelSim.
+
+# Day 13
+
+TODO: Merge Fetch et ICache
