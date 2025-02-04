@@ -198,3 +198,11 @@ Aussi, le test bench Execute fonctionne pour les opérations arithmétiques basi
 Il semble qu'il y ait un souci avec le BCC cependant. Il faudra le corriger la prochaine fois.
 
 Il faut aussi terminer le test bench Execute afin de tester toutes les instructions et vérifier qu'elles fonctionnent.
+
+# Day 14
+
+Nous avons continué à débugger le testbench Execute, et nous sommes rendus compte de pas mal de soucis, surtout sur les valeurs d'initialisation et aussi ModelSim qui parfois décide de ne pas se mettre à jour.
+
+Il y a un problème avec l'instruction MOV du r2 vers r3 dans le testbench, ou la valeur ne semble pas être copiée...
+
+Puis par la suite, ou les mauvaises valeurs sont propagées depuis p0 et p1, sûrement un problème lié aux coups d'horloge.
