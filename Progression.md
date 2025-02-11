@@ -211,6 +211,8 @@ Puis par la suite, ou les mauvaises valeurs sont propagées depuis p0 et p1, sû
 
 Le problème a été corrigé, il s'agissait bien d'un problème au niveau des coups d'horloge. Pour remédier à cela, nous avons harmonisé tous les testbench et Negedge/Posedge.
 
+![1000016261](https://github.com/user-attachments/assets/b19bbc53-5190-4928-ba9a-0d800a6abfe2)
+
 Toutes les opérations basiques fonctionnent sur le testbench Execute, donc tout sauf les Branch. Le travail a commencé.
 
 Petite erreur à corriger néanmoins sur LDR et STR, il semble que les deux instructions ont été inversés dans le Decode.
