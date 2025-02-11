@@ -206,3 +206,13 @@ Nous avons continué à débugger le testbench Execute, et nous sommes rendus co
 Il y a un problème avec l'instruction MOV du r2 vers r3 dans le testbench, ou la valeur ne semble pas être copiée...
 
 Puis par la suite, ou les mauvaises valeurs sont propagées depuis p0 et p1, sûrement un problème lié aux coups d'horloge.
+
+# Day 15
+
+Le problème a été corrigé, il s'agissait bien d'un problème au niveau des coups d'horloge. Pour remédier à cela, nous avons harmonisé tous les testbench et Negedge/Posedge.
+
+Toutes les opérations basiques fonctionnent sur le testbench Execute, donc tout sauf les Branch. Le travail a commencé.
+
+Petite erreur à corriger néanmoins sur LDR et STR, il semble que les deux instructions ont été inversés dans le Decode.
+
+Par ailleurs, le testbench Decode+Execute est maintenant en développement.
