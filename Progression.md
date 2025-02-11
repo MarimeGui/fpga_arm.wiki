@@ -218,3 +218,5 @@ Toutes les opérations basiques fonctionnent sur le testbench Execute, donc tout
 Petite erreur à corriger néanmoins sur LDR et STR, il semble que les deux instructions ont été inversés dans le Decode.
 
 Par ailleurs, le testbench Decode+Execute est maintenant en développement.
+
+Aussi, ne manquerait t-il pas un mécanisme pour éviter l'écriture sur les registres quand il n'y en a pas besoin ?
