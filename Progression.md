@@ -220,3 +220,15 @@ Petite erreur à corriger néanmoins sur LDR et STR, il semble que les deux inst
 Par ailleurs, le testbench Decode+Execute est maintenant en développement.
 
 Aussi, ne manquerait t-il pas un mécanisme pour éviter l'écriture sur les registres quand il n'y en a pas besoin ?
+
+# Day 16
+
+Pas mal de travail sur les testbenches DECODE et EXECUTE.
+
+Tout semble fonctionner convenablement maintenant, bien que le Branch reste encore non testé, car il faut tester la machine en entier pour vérifier que tout se propage correctement.
+
+Les tests sur carte physique continuent toujours, il semble y avoir quelques soucis sur l'ALU avec des sorties ne correspondant pas à ce qui est attendu.
+
+Des recherches ont commencé pour l'intégration d'un uP Microblaze pour tester la communication en interne.
+
+Pour la prochaine fois, il faudra créer un module regroupant toutes les sous parties (FETCH, DECODE et EXECUTE) et créer un testbench pour celui-ci.
