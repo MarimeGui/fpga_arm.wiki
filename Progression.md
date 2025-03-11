@@ -241,4 +241,9 @@ Par ailleurs, il y a eu une petite correction du test bench D-Cache.
 
 Pour avoir un retour lorsque le microprocesseur sera sur une carte FPGA, un GPIO basique a été mis en place.
 
+Pour la communication en série, on essaye de simuler grâce au Microblaze et un module série. Il y a eu quelques soucis concernant la synthèse.
+
 La semaine prochaine, nous recevrons un tutoriel Microblaze pour utiliser un CPU de test.
+
+Pour la semaine prochaine, il faut terminer le code du CPU global, effectuer les derniers tests ModelSim.
+Il va falloir aussi commencer le compte rendu et la présentation.
