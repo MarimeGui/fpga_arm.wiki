@@ -232,3 +232,13 @@ Les tests sur carte physique continuent toujours, il semble y avoir quelques sou
 Des recherches ont commencé pour l'intégration d'un uP Microblaze pour tester la communication en interne.
 
 Pour la prochaine fois, il faudra créer un module regroupant toutes les sous parties (FETCH, DECODE et EXECUTE) et créer un testbench pour celui-ci.
+
+# Day 17
+
+On continue d'implémenter les dernières lignes de code, aujourd'hui assemblage du FETCH DECODE EXECUTE en un seul module CPU et vérification interactions FETCH et I-Cache.
+
+Par ailleurs, il y a eu une petite correction du test bench D-Cache.
+
+Pour avoir un retour lorsque le microprocesseur sera sur une carte FPGA, un GPIO basique a été mis en place.
+
+La semaine prochaine, nous recevrons un tutoriel Microblaze pour utiliser un CPU de test.
