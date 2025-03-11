@@ -247,3 +247,5 @@ La semaine prochaine, nous recevrons un tutoriel Microblaze pour utiliser un CPU
 
 Pour la semaine prochaine, il faut terminer le code du CPU global, effectuer les derniers tests ModelSim.
 Il va falloir aussi commencer le compte rendu et la présentation.
+
+![1000018451](https://github.com/user-attachments/assets/df8740bf-9153-4264-82ba-074b8e5b1a6d)
