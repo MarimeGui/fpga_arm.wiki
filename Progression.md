@@ -249,3 +249,15 @@ Pour la semaine prochaine, il faut terminer le code du CPU global, effectuer les
 Il va falloir aussi commencer le compte rendu et la présentation.
 
 ![1000018451](https://github.com/user-attachments/assets/df8740bf-9153-4264-82ba-074b8e5b1a6d)
+
+# Day 18
+
+Nous avons enfin mis les tests de Branch dans le CPU testbench. Après une petite correction du ICache, le CPU semble fonctionner !
+
+Peut-être aurons nous des soucis pour avec des écritures et lectures concurrentes lors des tests physiques.
+
+Un petit chenillard a été écrit, il sera utile pour le test sur carte.
+
+Il reste un reset à mettre en place, lors de l'envoi d'un nouveau code au CPU.
+
+Il faut envoyer le document d'auto évaluation avant Dimanche soir.
